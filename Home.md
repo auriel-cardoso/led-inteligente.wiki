@@ -1,1 +1,2 @@
-Welcome to the led-inteligente wiki!
+# ¡Bienvenidos!
+Aquí estará documentada toda la información respecto al proyecto de led-inteligente, consulta alguna de las páginas de al lado para conocer algún aspecto ya definido del programa, o bien puedes crear un nuevo documento definiendo un nuevo aspecto o simplemente una idea relacionada al proyecto :)
