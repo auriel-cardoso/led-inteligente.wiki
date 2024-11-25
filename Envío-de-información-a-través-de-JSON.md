@@ -13,7 +13,7 @@ En la dinámica de comunicación utilizaremos JSON para el envío sencillo de da
 }
 ```
 2. Encender los LED al detectar movimiento.
-```
+```json
 {
   "type": "event",
   "value": {
